@@ -1,0 +1,206 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: url('your-image.jpg') no-repeat center center/cover; /* Optional background */
+    backdrop-filter: blur(6px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    background-color: #c4cbd455; /* Fallback if image not found */
+}
+
+/* ===== Headings and Text ===== */
+h1 {
+    color: #076b78;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.tagline {
+    font-style: italic;
+    font-size: small;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ===== Login Box ===== */
+.login-box {
+    background: white;
+    border: 0.5px solid #076b78;
+    border-radius: 40px 0;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+    width: 320px;
+    padding: 30px;
+}
+
+/* ===== Subheading ===== */
+h2 {
+    background: #076b78;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 0 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: fit-content;
+    margin-bottom: 20px;
+}
+
+/* ===== Form Elements ===== */
+label {
+    font-weight: bold;
+    color: #076b78;
+}
+
+input {
+    outline: none;
+    width: 95%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid rgb(164, 156, 156);
+    color: #076b78;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #076b78;
+    box-shadow: 0 0 6px rgba(7, 107, 120, 0.5);
+}
+
+/* ===== Button ===== */
+button {
+    width: 50%;
+    padding: 8px;
+    background-color: #076b78;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 0 15px;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+    margin-top: 15px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #098899;
+    transform: scale(1.05);
+}
+
+/* ===== Links ===== */
+a {
+    color: #076b78;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    font-style: italic;
+    text-decoration: none;
+}
+
+/* ===== Footer Links Section ===== */
+.forgot {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    text-align: left;
+    text-decoration: #076b78;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 400px) {
+    .login-box {
+        width: 90%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.3rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+        width: auto;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .forgot {
+        text-align: center;
+        text-decoration: none;
+    }
+}
+
+#togglePassword {
+    cursor: pointer;
+    font-size: 0.7rem;
+    color: #076b78;
+    
+}
+
+/* Password field container */
+.password-field {
+  position: relative;
+  width: 100%;
+}
+
+/* The span eye icon */
+.password-field span {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1rem;
+  color: #076b78;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+.password-field span:hover {
+  color: #098899;
+}
+
+/* Strength feedback below input */
+.strength-text {
+  font-size: 0.5rem;
+  margin: 4px 0 0 0;
+}
+
+.weak {
+  color: red;
+}
+
+.medium {
+  color: orange;
+}
+
+.strong {
+  color: green;
+}
+
+/* === Password shake + glow animation === */
+
+/* Red glow when password is weak */
+input.weak-glow {
+  border-color: red !important;
+  box-shadow: 0 0 8px red;
+  animation: shake 0.3s ease-in-out;
+}
+
+/* Shake animation */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+

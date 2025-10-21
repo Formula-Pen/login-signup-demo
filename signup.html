@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ojoola Tech Solutions - Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ojoola Advanced Tech Solutions</h1>
+    <div class="tagline">
+      <p>Providing Tech Solutions for Innovative Development</p>
+    </div>
+
+    <div class="form-container">
+      <div class="form-box">
+        <h2>Sign Up</h2>
+
+        <form id="signup-form">
+          <label for="signup-name">Full Name</label><br>
+          <input type="text" id="signup-name" name="name" placeholder="Enter your full name" required><br><br>
+
+          <label for="signup-email">Email Address</label><br>
+          <input type="email" id="signup-email" name="email" placeholder="Enter your email" required><br><br>
+
+          <label for="signup-password">Password</label><br>
+          <div class="password-wrapper">
+            <input type="password" id="signup-password" name="password" placeholder="Create a password" required>
+            <span id="toggleSignupPassword" class="toggle-btn" title="Show/Hide password">👁️</span>
+          </div>
+          <p id="signup-password-strength" class="strength-text"></p><br>
+
+          <button type="submit">Sign Up</button>
+        </form>
+
+        <p class="toggle-link">Already have an account? <a href="index.html">Login</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

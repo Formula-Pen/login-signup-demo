@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ojoola Tech Solutions</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+  <div class="container">
+    <h1>Ojoola Advanced Tech Solutions</h1>
+    <div class="tagline">
+      <p>Providing Tech Solutions for Innovative Development</p>
+    </div>
+
+    <div class="login-box">
+      <h2>Login</h2>
+
+      <form id="loginForm">
+        <label for="email">Email Address</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label for="password">Password</label><br>
+        <div class="password-wrapper">
+          <input type="password" id="password" name="password" placeholder="Enter your password" required>
+          <span id="togglePassword" class="toggle-btn" title="Show/Hide password">👁️</span>
+        </div>
+        <p id="password-strength" class="strength-text"></p><br>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <div class="forgot">
+        <p><a href="#">Forgot password?</a></p>
+        <p>Don’t have an account? <a href="signup.html">Sign Up</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
